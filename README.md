@@ -35,7 +35,7 @@ A small macOS app that updates your World of Warcraft addons with [CurseBreaker]
    See the CurseBreaker README for the sources it supports (GitHub, WoWInterface, Wago, Tukui) and the `import` command.
 3. **Build and install this app:**
    ```bash
-   git clone https://github.com/<you>/update-and-play-wow.git
+   git clone https://github.com/petermiles/update-and-play-wow.git
    cd update-and-play-wow
    ./build.sh install
    ```
