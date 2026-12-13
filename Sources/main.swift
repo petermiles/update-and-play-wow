@@ -525,8 +525,16 @@ struct ContentView: View {
         }
         .padding(.horizontal, 30).padding(.top, 18)
 
-        VStack(spacing: 6) {
-          ForEach(u.rows) { RowView(row: $0) }
+        // up to 6 rows fit; more scroll
+        Group {
+          if u.rows.count > 6 {
+            ScrollView(.vertical, showsIndicators: true) {
+              VStack(spacing: 6) { ForEach(u.rows) { RowView(row: $0) } }
+            }
+            .frame(height: 6 * 44)
+          } else {
+            VStack(spacing: 6) { ForEach(u.rows) { RowView(row: $0) } }
+          }
         }
         .padding(.horizontal, 24).padding(.top, 16)
 
